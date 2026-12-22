@@ -36,8 +36,8 @@ uvicorn app.main:app --reload
 
 ### 4. View API Documentation
 Open your browser and navigate to:
-- **Swagger UI:** `[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)`
-- **ReDoc:** `[http://127.0.0.1:8000/redoc](http://127.0.0.1:8000/redoc)`
+- **Swagger UI:** `http://127.0.0.1:8000/docs`
+- **ReDoc:** `http://127.0.0.1:8000/redoc`
 
 ## Author
 **Minh Ly** - [GitHub](https://github.com/lytrieuminh)
